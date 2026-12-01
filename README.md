@@ -4,6 +4,7 @@
 [![PyPI - Status](https://img.shields.io/pypi/status/pylint-explicit-return)](https://pypi.python.org/pypi/pylint-explicit-return/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/pylint-explicit-return.svg)](https://github.com/nhairs/pylint-explicit-return)
 [![License](https://img.shields.io/github/license/nhairs/pylint-explicit-return.svg)](https://github.com/nhairs/pylint-explicit-return)
+![Build Status](https://github.com/nhairs/pylint-explicit-return/actions/workflows/test.yml/badge.svg)
 
 > Explicity is better than implicit.
 > > The Zen of Python (PEP 20)
